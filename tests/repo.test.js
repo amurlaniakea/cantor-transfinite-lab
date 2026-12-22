@@ -10,3 +10,8 @@ test("SPDX, trilingual UI, dark theme, and signature", () => {
   assert.match(html, /MagoPredator/);
   assert.match(app, /es:[\s\S]*fr:[\s\S]*en:/);
 });
+test('zigzagGrid in app.js', () => {
+  const app = fs.readFileSync('src/app.js', 'utf8');
+  assert.match(app, /zigzagGrid\s*=\s*\(n\s*=\s*4\)/);
+  assert.match(app, /zigzagGrid\(4\)/);
+});

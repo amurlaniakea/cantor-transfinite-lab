@@ -42,6 +42,7 @@ function drawCantor(cv, n, z) {
   };
   seg(10, (cv.width - 20) * z, 0, 8);
 }
+const zigzagGrid=(n=4)=>Array.from({length:n*n},(_,k)=>{const r=Math.floor(k/n)+1,c=(k%n)+1;return `<div class="q-cell">#${k+1} ${r}/${c}</div>`;}).join("");
 function render() {
   const t = I18N[lang], st = document.getElementById("stage");
   document.documentElement.lang = lang;
