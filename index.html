@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>cantor-transfinite-lab</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>cantor-transfinite-lab</strong> <a href="https://github.com/amurlaniakea/cantor-transfinite-lab" target="_blank" rel="noopener">GitHub</a></div>
+    <div class="controls">
+      <select id="langSelect"><option value="es">ES</option><option value="fr">FR</option><option value="en">EN</option></select>
+      <button id="themeToggle" type="button">Tema</button>
+    </div>
+  </header>
+  <main class="container">
+    <nav class="tabs" id="tabs"></nav>
+    <section id="stage" class="panel"></section>
+    <details class="panel muted" open><summary id="epiTitle"></summary><p id="epiBody"></p></details>
+  </main>
+  <footer class="footer">
+    <span>«Tecnósfera al servicio de la Biósfera.» — «La Paz Es El Camino.»</span>
+    <a href="https://dev.to/magopredator" target="_blank" rel="noopener"><span class="sig-green">MagoPredator</span> <span class="sig-red">SPAIN</span></a>
+  </footer>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
