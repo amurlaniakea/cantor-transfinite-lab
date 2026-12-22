@@ -53,7 +53,7 @@ function render() {
   document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { tab = +b.dataset.t; render(); });
   if (tab === 0) {
     const map = Array.from({ length: rooms }, (_, i) => `${i + 1}→${mode === "n+1" ? i + 2 : (i + 1) * 2}`).join(" | ");
-    st.innerHTML = `<p>${t.h1}</p><button id="b1">+1 (n+1)</button> <button id="b2">Bus ∞ (2n)</button><p>${map}</p><p>Z: 0, 1, -1, 2, -2… | Q: 1/1, 1/2, 2/1, 3/1, 2/2, 1/3…`<div class="q-grid">${zigzagGrid(4)}</div>`;
+    st.innerHTML = `<p>${t.h1}</p><button id="b1">+1 (n+1)</button> <button id="b2">Bus ∞ (2n)</button><p>${map}</p><p>Z: 0, 1, -1, 2, -2… | Q: 1/1, 1/2, 2/1, 3/1, 2/2, 1/3…</p><div class="q-grid">${zigzagGrid(4)}</div>`;
     document.getElementById("b1").onclick = () => { mode = "n+1"; rooms++; render(); };
     document.getElementById("b2").onclick = () => { mode = "2n"; rooms = Math.min(rooms + 2, 12); render(); };
   }
